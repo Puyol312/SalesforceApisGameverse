@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GAMEVERSE :: PANEL DE ERRORES</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <header>
+    <h1>&gt; GAMEVERSE_API // PANEL DE ERRORES<span class="cursor">_</span></h1>
+    <div class="auth">
+      <label for="adminKey">ADMIN KEY:</label>
+      <input id="adminKey" type="password" autocomplete="off" placeholder="x-admin-key">
+      <button id="connectBtn" type="button">CONECTAR</button>
+      <button id="resetAllBtn" type="button" class="danger">RESETEAR TODOS</button>
+    </div>
+    <p id="status" class="status">DESCONECTADO</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>[ SISTEMAS ]</h2>
+      <div id="systems" class="grid"></div>
+    </section>
+
+    <section>
+      <h2>[ ACTIVIDAD RECIENTE ]</h2>
+      <table>
+        <thead>
+          <tr><th>HORA</th><th>SISTEMA</th><th>ENDPOINT</th><th>STATUS</th><th>ESCENARIO</th><th>MS</th></tr>
+        </thead>
+        <tbody id="log"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="panel.js"></script>
+</body>
+</html>

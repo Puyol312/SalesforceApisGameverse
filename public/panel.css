@@ -1,0 +1,67 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 16px;
+  background: #000;
+  color: #00ff41;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 14px;
+  background-image: repeating-linear-gradient(
+    0deg, rgba(0, 255, 65, 0.04) 0, rgba(0, 255, 65, 0.04) 1px, transparent 1px, transparent 3px
+  );
+}
+
+h1, h2 { margin: 0 0 8px; text-shadow: 0 0 6px #00ff41; }
+h1 { font-size: 20px; }
+h2 { font-size: 16px; margin-top: 24px; }
+
+.cursor { animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+
+.auth { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+
+input, select {
+  background: #000;
+  color: #00ff41;
+  border: 1px solid #00ff41;
+  padding: 6px;
+  font-family: inherit;
+  font-size: 14px;
+}
+input:focus, select:focus, button:focus { outline: 2px solid #00ff41; outline-offset: 1px; }
+
+button {
+  background: #000;
+  color: #00ff41;
+  border: 1px solid #00ff41;
+  padding: 6px 12px;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+button:hover:not(:disabled) { background: #00ff41; color: #000; }
+button:disabled { opacity: 0.4; cursor: not-allowed; }
+button.danger { border-color: #ff3b3b; color: #ff3b3b; }
+button.danger:hover:not(:disabled) { background: #ff3b3b; color: #000; }
+
+.status { margin: 4px 0; }
+.status.error { color: #ff3b3b; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
+
+.card { border: 1px solid #00ff41; padding: 10px; }
+.card.disabled { opacity: 0.45; }
+.card h3 { margin: 0 0 6px; font-size: 15px; }
+.card .row { margin: 6px 0; display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.card select { flex: 1; min-width: 160px; }
+.card input[type="number"] { width: 70px; }
+.card .meta { color: #00c030; font-size: 12px; }
+
+.badge { padding: 1px 6px; border: 1px solid #00ff41; }
+.badge.err { border-color: #ff3b3b; color: #ff3b3b; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #00ff41; padding: 4px 6px; text-align: left; font-size: 12px; }
+th { background: #003b0f; }
+td.bad { color: #ff3b3b; }
